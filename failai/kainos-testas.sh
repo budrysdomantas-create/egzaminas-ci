@@ -8,10 +8,8 @@ OUT=$( "$S" 0 2>/dev/null )
 
 if [ "$OUT" -eq 0 ]; then
 	echo "✅Pirmas testas su argumentu 0 sekmingas"
-	#PASS=$((PASS + 1))
 else
 	echo "❌Pirmas testas su argumentu 0 nesekmingas"
-	#FAIL=$((FAIL + 1))
 	exit 1
 fi
 
